@@ -1,3 +1,11 @@
 h1{
-  color:rgb(217, 0, 255)
+  color: rgb(158, 207, 44);
+}
+
+.MasterCard{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  justify-content: space-around;
+  align-items: center;
+  height: 100vh;
 }
